@@ -21,8 +21,7 @@ User → CloudFront → Private Amazon S3 Bucket
 7. Configured the default root object as index.html.
 8. Tested website access using the CloudFront URL.
 
-## Live Demo
-Add your CloudFront URL here.
+
 
 ## Project Features
 - Static website hosting.
@@ -36,10 +35,4 @@ Add your CloudFront URL here.
 - Implementing Origin Access Control.
 - Learning secure cloud content delivery.
 
-## Future Improvements
-- Connect a custom domain using Route 53.
-- Configure a custom SSL certificate using ACM.
-- Explore AWS monitoring and security services.
 
-## Author
-Afreen
